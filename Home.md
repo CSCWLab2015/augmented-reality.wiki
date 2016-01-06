@@ -4,7 +4,7 @@ The Conceptual Design:
 * [First Iteration](https://github.com/CSCWLab2015/augmented-reality/wiki/First-Iteration)
 
 Data Structures for visualization:
-* Resources
+* [Resources](https://github.com/CSCWLab2015/augmented-reality/wiki/Resources)
 * Printer Process
 * Errors
 * Letter Representations
