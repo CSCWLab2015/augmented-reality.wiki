@@ -6,4 +6,4 @@ The Conceptual Design:
 Data Structures for visualization:
 * [Resources](https://github.com/CSCWLab2015/augmented-reality/wiki/Resources)
 * [Printer Process and Errors](https://github.com/CSCWLab2015/augmented-reality/wiki/Printer-Process-and-Errors)
-* Letter Representations
+* [Letter Representations](https://github.com/CSCWLab2015/augmented-reality/wiki/Letter-Representations)
