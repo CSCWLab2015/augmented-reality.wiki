@@ -1,5 +1,6 @@
-We would like to receive information about the content of the warehouses. We are using the already existing JSON files at the webserver. The resources.json file looks like this:
+We would like to receive information about the content of the warehouses. We are using the already existing JSON files at the webserver. 
 
+Resources.json:
   ```json
 [
 	{
