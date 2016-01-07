@@ -4,7 +4,7 @@ We have researched about related work and they gave us an initial idea of how we
 
 ### Step 1: Giving the current status of the system
 
-![](http://i.imgur.com/cHHk4yu.png)
+![](http://i.imgur.com/E1ndSAY.png)
 
 ### Step 2: Clicking and viewing the details
 
