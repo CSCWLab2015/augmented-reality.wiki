@@ -3,6 +3,10 @@ Welcome to the augmented-reality wiki!
 The Conceptual Design:
 * [First Iteration](https://github.com/CSCWLab2015/augmented-reality/wiki/First-Iteration)
 
+Markers:
+* Experiments on markers
+* What we use a marker
+
 Data Structures for visualization:
 * [Resources](https://github.com/CSCWLab2015/augmented-reality/wiki/Resources)
 * [Printer Process and Errors](https://github.com/CSCWLab2015/augmented-reality/wiki/Printer-Process-and-Errors)
