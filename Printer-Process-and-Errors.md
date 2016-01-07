@@ -31,8 +31,8 @@ Errors.json:
 	{
 		"Bricks availability": "OK",
 		"Picking up the brick": "OK",
-		"Brick location on plate": "ERROR",
-		"Brick printing": "NOT DONE YET"
+		"Brick correctly located": "ERROR",
+		"Brick is printed": "NOT DONE YET"
 	}
 ]
    ```
