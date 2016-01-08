@@ -27,6 +27,7 @@ The nxt team has analyzed the possible errors, that might occur during the print
 * Printer head could not take the brick
 * Brick is not located correctly
 * Brick is not stuck on plate
+
 We would like to visualize these errors. The json file that would give us the errors would look as follows:
 
 Errors.json:
