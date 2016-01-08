@@ -12,6 +12,15 @@ Process.json:
 	}
 ]
    ```
+
+```
+{
+  "letter": "A",
+  "index": 10,
+	"error": "error message"
+}
+```
+
 After receiving this we will visualize the printing stage like below. This image is just for giving an idea. The actual representation will look more realistic.
 
 ![](http://i.imgur.com/Or7C5Yv.png) 
