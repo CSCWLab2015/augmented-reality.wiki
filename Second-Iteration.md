@@ -23,4 +23,4 @@ All these animations will occur above the printer's NXT. Below can be seen an sn
 
 We have ommited the "Clicking and viewing the details" steps from our concept, because we have no extra valuable information, which we can show. Following that animations are not running according to clicking a button from the detailed information page. The animations occur when they needed to be shown. 
 
-Also the step " More detailed runtime status of the current system" is ommited, because it does not provide any useful information also.
+Also the step " More detailed runtime status of the current system" is ommited, because it does not provide any useful information.
