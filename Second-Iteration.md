@@ -16,4 +16,5 @@ We plan to provide 5 animations, which are:
 * 4 type of errors during the printing process.
 
 All these animations will occur above the printer's NXT. Below can be seen an snippet from the printing the letter A animation.
+
 ![](http://i.imgur.com/XSQmdxu.png)
