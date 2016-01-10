@@ -4,20 +4,11 @@ We would like to visualize the printer process and for that we need the current 
 
 Process.json:
 
-  ```json
-[
-	{
-		"letter": "A",
-		"index": 10
-	}
-]
-   ```
-
-```
+```json
 {
   "letter": "A",
   "index": 10,
-	"error": "error message"
+  "error": "error message"
 }
 ```
 
@@ -37,17 +28,4 @@ The nxt team has analyzed the possible errors, that might occur during the print
 * Brick is not located correctly
 * Brick is not stuck on plate
 
-We would like to visualize these errors. The json file that would give us the errors would look as follows:
-
-Errors.json:
-
-  ```json
-[
-	{
-		"Status": "ERROR",
-		"Message": "Brick is not available"
-	}
-]
-   ```
-At the example above we can understand that the printer head couldn't be alligned with the correct nipple that brick should attach.
-
+We would like to visualize these errors. We can have this information from the previous json file under error message.
