@@ -6,7 +6,6 @@ The Conceptual Design:
 
 Markers: (This section will be written soon)
 * Experiments on markers
-* What we use a marker
 
 Data Structures for visualization:
 * [Resources](https://github.com/CSCWLab2015/augmented-reality/wiki/Resources)
