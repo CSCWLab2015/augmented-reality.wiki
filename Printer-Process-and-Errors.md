@@ -6,9 +6,10 @@ Process.json:
 
 ```json
 {
+  "status": "printing",
   "letter": "A",
   "index": 10,
-  "error": "error message"
+  "error": ""
 }
 ```
 
