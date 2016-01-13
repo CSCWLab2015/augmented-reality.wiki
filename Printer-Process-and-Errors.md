@@ -15,7 +15,7 @@ Process.json:
 
 After receiving this we will visualize the printing stage like below. This image is just for giving an idea. The actual representation will look more realistic.
 
-![](http://i.imgur.com/Or7C5Yv.png) 
+![](http://i.imgur.com/jbJcK3m.jpg) 
 
 If the json file contains the index as 25, then it means that printing is over. As a result the visualization would be the whole letter:
 
