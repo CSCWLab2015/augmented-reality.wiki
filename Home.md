@@ -5,7 +5,7 @@ The Conceptual Design:
 * [Second Iteration](https://github.com/CSCWLab2015/augmented-reality/wiki/Second-Iteration)
 
 Markers: (This section will be written soon)
-* Experiments on markers
+* [Experiments on markers]
 
 Data Structures for visualization:
 * [Resources](https://github.com/CSCWLab2015/augmented-reality/wiki/Resources)
