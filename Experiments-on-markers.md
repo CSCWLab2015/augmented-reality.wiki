@@ -14,18 +14,19 @@ In detail, we did the following experiments:
 
  The two markers above resulted in 0 features, so naturally the have a rating of 0 for augmentability.
 
-* Black and white markers have features but still their augmentable rating is 0.
-![] (http://i.imgur.com/6wsRdJq.png?1) has the features: ![] (http://i.imgur.com/SSJ0NF1.png?1)     
-![] (http://i.imgur.com/VLPc0zK.png?1) has the features: ![] (http://i.imgur.com/2vSrfFx.png?1)
+* Black and white markers have features but still their augmentable rating is 0.  
+
+![] (http://i.imgur.com/kZyEEFn.png?1) has the features: ![] (http://i.imgur.com/SSJ0NF1.png?1)     
+![] (http://i.imgur.com/ddPSrjj.png?1) has the features: ![] (http://i.imgur.com/2vSrfFx.png?1)
 
 * We also thought of putting a lego logo on one side for increasing the rating.
-![] (http://i.imgur.com/TEdyP1e.png?1) has the features: ![] (http://i.imgur.com/zoSpwMh.png?1)
+![] (http://i.imgur.com/iuNlT61.png?1) has the features: ![] (http://i.imgur.com/zoSpwMh.png?1)
 This method also did not affect the augmentability rating and it is still 0.
 
 * After that we thought of only using the lego logo at all the grids.
- ![] (http://i.imgur.com/AS2e1Pg.png?1) has the features: ![] (http://i.imgur.com/KFXauKV.png?1)
+ ![] (http://i.imgur.com/UREMdBp.png?1) has the features: ![] (http://i.imgur.com/KFXauKV.png?1)
 It has augmentable rating of 5, which is perfect, but we have to consider how to vary the logos to make every marker unique. That’s why we tried a different variation like below:
-![] (http://i.imgur.com/q8fw8Nb.png?1) has the features: ![] (http://i.imgur.com/kcQnQYw.png?1)
+![] (http://i.imgur.com/5qQjsNn.png?1) has the features: ![] (http://i.imgur.com/kcQnQYw.png?1)
 
 It has augmentable rating of 4, which seems nice, but we have concerns about how to vary it and its size. If we change the orientation of the lego logos, then they could look the same from different perspectives.
 
@@ -35,8 +36,8 @@ It has augmentable rating of 4, which seems nice, but we have concerns about how
  ![] (http://i.imgur.com/ZtBsouk.jpg?1) has features: ![] (http://i.imgur.com/PRSpYu3.png?1)
 
 * Also we have tried the pictures of legos:
- ![] (http://i.imgur.com/I6oPziW.jpg?1) has features: ![] (http://i.imgur.com/ptZJFPz.png?1) 
- ![] (http://i.imgur.com/UFBEUB0.jpg?1) has features: ![] (http://i.imgur.com/oXXz98i.png?1)
+ ![] (http://i.imgur.com/VTNxwaz.jpg?1) has features: ![] (http://i.imgur.com/ptZJFPz.png?1) 
+ ![] (http://i.imgur.com/mxcLVj4.jpg?1) has features: ![] (http://i.imgur.com/oXXz98i.png?1)
 As it can be easily seen, there are not enough features from legos also.
 
 In conclusion we have discussed our experiments with Constantin and we came to a decision that we should use either the frame markers supported by Vuforia or the image targets which are generated from [this](http://www.brosvision.com/ar-marker-generator/) website that creates arbitrary image markers, because lego pieces does not provide enough features for tracking.
