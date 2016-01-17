@@ -68,8 +68,10 @@ The plate is of size 6.4x4.8cm.
 ##Try 3:
 We experimented several frame markers in the real lego production line and we ended up with the following;
     
-* For the printer we will use a frame marker of size 6,4x6,4cm which we will locate on the top of the printer. ![] (http://i.imgur.com/m5dlZLE.jpg?1)
-* For the plates we will use frame markers of size 4,4x4,4cm which we will locate on the side of the plate. ![](http://i.imgur.com/Ayly8oH.jpg?1)
+* For the printer we will use a frame marker of size 6,4x6,4cm which we will locate on the top of the printer.  
+![] (http://i.imgur.com/m5dlZLE.jpg?1)
+* For the plates we will use frame markers of size 4,4x4,4cm which we will locate on the side of the plate.  
+![](http://i.imgur.com/Ayly8oH.jpg?1)
 * For the warehouse we didn’t decide since the warehouse is not ready yet.(Probably on the top as in the printer.)
 
 As for the frame markers' material, we first printed them in hard paper, cause we thought it will be more stable during the production process but there is a problem with the light reflection so we decided to use the normal paper instead which works much better.
