@@ -2,17 +2,17 @@
 
 ##Try 1:
 
-We created 8 markers and we tried 5 of them. You can get 5 stars at most if the tracking can be done successfully and 0 stars if the tracking is not possible. We obtained 5 stars with only 1 marker and 4 stars with another one. And those two successful markers are the ones that we used different combination of lego logos. The others which were just different color combinations we got no stars meaning that they are not trackable. So as a conclusion we decide not to use color combinations as marker.
+We created 8 markers and we tried 5 of them. In Vuforia, you can get at most 5 stars if the tracking can be done successfully and 0 stars if the tracking is not possible. We obtained 5 stars with only one marker and 4 stars with another one. And those two successful markers are the ones that we used different combination of lego logos. For the others which were just different color combinations we got no stars which means that they are not trackable. So as a conclusion we decide not to use color combinations as a marker.
 
 In detail, we did the following experiments:
 
-* Firstly, if we summarize all the features we get from the markers we created by paint, we can see the features as follows:
-![] (https://drive.google.com/open?id=0B0E1whnQF33IcTh5NjZHUXVZakE)
-![] (https://drive.google.com/open?id=0B0E1whnQF33IRURaeUJ0bWVVTUk)
- The two markers above resulted  in 0 features, so naturally the have a rating of 0 for augmentability.
+* Firstly, if we summarize all the features we got from the markers we created by paint, we can see the features as it follows:
+![] (http://i.imgur.com/cviC01P.png?1)
+![] (http://i.imgur.com/IO9Mf8Q.png?1)
+ The two markers above resulted in 0 features, so naturally the have a rating of 0 for augmentability.
 
 * Black and white markers have features but still their augmentable rating is 0.
-![] (https://drive.google.com/open?id=0B8oTNR0cDXtDX2g2czUzZ2E5a1k) has the features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-eb0RMbmdMSHZLdjA)     
+![] (http://i.imgur.com/6wsRdJq.png?1) has the features: ![] (http://i.imgur.com/SSJ0NF1.png?1)     
 ![] (https://drive.google.com/open?id=0B8oTNR0cDXtDREttakVZUWszTW8) has the features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-eSFBhT2M1dUpHQkE)
 
 * We also thought of putting a lego logo on one side for increasing the rating.
