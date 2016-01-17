@@ -24,7 +24,8 @@ In detail, we did the following experiments:
 
 This method also did not affect the augmentability rating and it is still 0.
 
-* After that we thought of only using the lego logo at all the grids.
+* After that we thought of only using the lego logo at all the grids.  
+
  ![] (http://i.imgur.com/UREMdBp.png?1) has the features: ![] (http://i.imgur.com/KFXauKV.png?1)  
 
 It has augmentable rating of 5, which is perfect, but we have to consider how to vary the logos to make every marker unique. That’s why we tried a different variation like below:  
