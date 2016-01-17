@@ -10,7 +10,8 @@ In detail, we did the following experiments:
 
 ![] (http://i.imgur.com/cviC01P.png?1)  
 
-![] (http://i.imgur.com/IO9Mf8Q.png?1)
+![] (http://i.imgur.com/IO9Mf8Q.png?1)  
+
  The two markers above resulted in 0 features, so naturally the have a rating of 0 for augmentability.
 
 * Black and white markers have features but still their augmentable rating is 0.
