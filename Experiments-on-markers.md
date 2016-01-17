@@ -6,8 +6,10 @@ We created 8 markers and we tried 5 of them. In Vuforia, you can get at most 5 s
 
 In detail, we did the following experiments:
 
-* Firstly, if we summarize all the features we got from the markers we created by paint, we can see the features as it follows:
-![] (http://i.imgur.com/cviC01P.png?1)
+* Firstly, if we summarize all the features we got from the markers we created by paint, we can see the features as it follows:  
+
+![] (http://i.imgur.com/cviC01P.png?1)  
+
 ![] (http://i.imgur.com/IO9Mf8Q.png?1)
  The two markers above resulted in 0 features, so naturally the have a rating of 0 for augmentability.
 
