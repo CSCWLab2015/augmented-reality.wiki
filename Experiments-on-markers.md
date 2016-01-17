@@ -36,19 +36,20 @@ It has augmentable rating of 4, which seems nice, but we have concerns about how
  ![] (http://i.imgur.com/UFBEUB0.jpg?1) has features: ![] (http://i.imgur.com/oXXz98i.png?1)
 As it can be easily seen, there are not enough features from legos also.
 
-In conclusion we have discussed our experiments with Constantin and we came to a decision that we should use either the frame markers supported by Vuforia or the image targets which are generated from [this](http://www.brosvision.com/ar-marker-generator/) website, because lego pieces does not provide enough features for tracking.
+In conclusion we have discussed our experiments with Constantin and we came to a decision that we should use either the frame markers supported by Vuforia or the image targets which are generated from [this](http://www.brosvision.com/ar-marker-generator/) website that creates arbitrary image markers, because lego pieces does not provide enough features for tracking.
 
-After what we discussed today, we decided to use frame markers that vuforia supports as well as image marker that we get from web site that creates arbitrary image markers. We would like to try how that works with tablet with different scales to see which one works best. 
 
 ##Try 2:
-Try different markers with the tablet. We experimented with markers from different distances. The results were;
-for 3 x 3 ; 50cm 
-for 4 x 4 ; 70cm
-for 5 x 5 ; 75cm and
-for 6.4 x 6.4 ; 95cm. 
-	We decide that 6.4 is too big and 3.3 is too small. 4 x 4 and 5 x 5 options were suitable and the most suitable one was 5 x 5. We will have our experiments with that.
-The plate is of size 6.4 x 4.8.
-	The marker can be seen below:
+
+We tried different markers with the tablet. We experimented the markers from different distances. The results were;
+    * for marker size 3x3cm ; 50cm distance
+    * for marker size 4x4cm ; 70cm distance
+    * for marker size 5x5cm ; 75cm distance and
+    * for marker size 6.4x6.4cm ; 95cm distance. 
+
+We decide that 6.4x6.4cm is too big and 3x3cm is too small. 4x4cm and 5x5cm options were suitable and the most suitable one was 5x5cm. We will have our experiments with that.
+The plate is of size 6.4x4.8cm.
+	The marker which we will use can be seen below:
 ![] (http://i.imgur.com/LGlA3bs.png?1)
 
 
