@@ -42,7 +42,7 @@ It has augmentable rating of 4, which seems nice, but we have concerns about how
 
 * Also we have tried the pictures of legos:  
 
- ![] (http://i.imgur.com/VTNxwaz.jpg?1) has features: ![] (http://i.imgur.com/ptZJFPz.png?1)  
+ ![] (http://i.imgur.com/VTNxwaz.jpg?1) has features: ![] (http://i.imgur.com/e8vYu2s.png?1)  
  ![] (http://i.imgur.com/mxcLVj4.jpg?1) has features: ![] (http://i.imgur.com/oXXz98i.png?1)  
 
 As it can be easily seen, there are not enough features from legos also.
