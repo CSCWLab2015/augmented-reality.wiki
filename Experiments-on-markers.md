@@ -42,7 +42,7 @@ After what we discussed today, we decided to use frame markers that vuforia supp
 
 
 
-
+##Try 3:
 We experimented several frame markers in the real lego production line and we ended up with the following;
     
 * For the printer we will use a frame marker of size 6,4x6,4cm which we will locate on the top of the printer. ![] (http://i.imgur.com/ZoZl8EV.jpg?1)
