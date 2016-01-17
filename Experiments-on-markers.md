@@ -2,7 +2,7 @@
 
 ##Try 1:
 
-We created 8 markers and we tried 5 of them. In Vuforia, you can get at most 5 stars if the tracking can be done successfully and 0 stars if the tracking is not possible. We obtained 5 stars with only one marker and 4 stars with another one. And those two successful markers are the ones that we used different combination of lego logos. For the others which were just different color combinations we got no stars which means that they are not trackable. So as a conclusion we decide not to use color combinations as a marker.
+We created 8 markers and we tried 5 of them. In Vuforia, you can get at most 5 stars if the tracking can be done successfully and 0 stars if the tracking is not possible. We obtained 5 stars with only one marker and 4 stars with another one. And those two successful markers are the ones that we used different combination of lego logos. For the others which were just different color combinations we got no stars which means that they are not trackable. So as a conclusion we decided not to use color combinations as a marker.
 
 In detail, we did the following experiments:
 
@@ -36,7 +36,7 @@ It has augmentable rating of 4, which seems nice, but we have concerns about how
  ![] (http://i.imgur.com/UFBEUB0.jpg?1) has features: ![] (http://i.imgur.com/oXXz98i.png?1)
 As it can be easily seen, there are not enough features from legos also.
 
-In conclusion we have discussed our experiments with Constantin and we have come to a decision that we should use either the frame markers supported by Vuforia or the image targets which are generated from `this` website, because lego pieces does not provide enough features for tracking.
+In conclusion we have discussed our experiments with Constantin and we came to a decision that we should use either the frame markers supported by Vuforia or the image targets which are generated from [this](http://www.brosvision.com/ar-marker-generator/) website, because lego pieces does not provide enough features for tracking.
 
 After what we discussed today, we decided to use frame markers that vuforia supports as well as image marker that we get from web site that creates arbitrary image markers. We would like to try how that works with tablet with different scales to see which one works best. 
 
