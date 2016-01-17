@@ -42,10 +42,10 @@ In conclusion we have discussed our experiments with Constantin and we came to a
 ##Try 2:
 
 We tried different markers with the tablet. We experimented the markers from different distances. The results were;
-    * for marker size 3x3cm ; 50cm distance
-    * for marker size 4x4cm ; 70cm distance
-    * for marker size 5x5cm ; 75cm distance and
-    * for marker size 6.4x6.4cm ; 95cm distance. 
+    *for marker size 3x3cm ; 50cm distance
+    *for marker size 4x4cm ; 70cm distance
+    *for marker size 5x5cm ; 75cm distance and
+    *for marker size 6.4x6.4cm ; 95cm distance. 
 
 We decide that 6.4x6.4cm is too big and 3x3cm is too small. 4x4cm and 5x5cm options were suitable and the most suitable one was 5x5cm. We will have our experiments with that.
 The plate is of size 6.4x4.8cm.
