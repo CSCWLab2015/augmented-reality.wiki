@@ -40,6 +40,15 @@ In conclusion we have discussed our experiments with Constantin and we have come
 
 After what we discussed today, we decided to use frame markers that vuforia supports as well as image marker that we get from web site that creates arbitrary image markers. We would like to try how that works with tablet with different scales to see which one works best. 
 
+##Try 2:
+Try different markers with the tablet. We experimented with markers from different distances. The results were;
+for 3 x 3 ; 50cm 
+for 4 x 4 ; 70cm
+for 5 x 5 ; 75cm and
+for 6.4 x 6.4 ; 95cm. 
+	We decide that 6.4 is too big and 3.3 is too small. 4 x 4 and 5 x 5 options were suitable and the most suitable one was 5 x 5. We will have our experiments with that.
+The plate is of size 6.4 x 4.8.
+	The marker can be seen below:
 
 
 ##Try 3:
