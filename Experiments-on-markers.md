@@ -49,8 +49,9 @@ We tried different markers with the tablet. We experimented the markers from dif
 
 We decide that 6.4x6.4cm is too big and 3x3cm is too small. 4x4cm and 5x5cm options were suitable and the most suitable one was 5x5cm. We will have our experiments with that.
 The plate is of size 6.4x4.8cm.
-	The marker which we will use can be seen below:
-![] (http://i.imgur.com/LGlA3bs.png?1)
+	The marker which we will use can be seen below:  
+
+![] (http://i.imgur.com/LGlA3bs.png?1)  
 
 
 ##Try 3:
