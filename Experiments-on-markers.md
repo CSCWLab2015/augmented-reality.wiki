@@ -13,27 +13,27 @@ In detail, we did the following experiments:
 
 * Black and white markers have features but still their augmentable rating is 0.
 ![] (http://i.imgur.com/6wsRdJq.png?1) has the features: ![] (http://i.imgur.com/SSJ0NF1.png?1)     
-![] (https://drive.google.com/open?id=0B8oTNR0cDXtDREttakVZUWszTW8) has the features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-eSFBhT2M1dUpHQkE)
+![] (http://i.imgur.com/VLPc0zK.png?1) has the features: ![] (http://i.imgur.com/2vSrfFx.png?1)
 
 * We also thought of putting a lego logo on one side for increasing the rating.
-![] (https://drive.google.com/open?id=0B0E1whnQF33IbllRTGhiY2Y1Wk0) has the features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-eUzRqUnI3Q0dUaEU)
+![] (http://i.imgur.com/TEdyP1e.png?1) has the features: ![] (http://i.imgur.com/zoSpwMh.png?1)
 This method also did not affect the augmentability rating and it is still 0.
 
 * After that we thought of only using the lego logo at all the grids.
- ![] (https://drive.google.com/open?id=0B0E1whnQF33IZ0VjUFpmcVA0WWs) has the features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-eTVMzckdsS0ExMEk)
+ ![] (http://i.imgur.com/AS2e1Pg.png?1) has the features: ![] (http://i.imgur.com/KFXauKV.png?1)
 It has augmentable rating of 5, which is perfect, but we have to consider how to vary the logos to make every marker unique. That’s why we tried a different variation like below:
-![] (https://drive.google.com/open?id=0B0E1whnQF33IZ0VjUFpmcVA0WWs) has the features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-eeXdEUm01YUZsdWc)
+![] (http://i.imgur.com/q8fw8Nb.png?1) has the features: ![] (http://i.imgur.com/kcQnQYw.png?1)
 
 It has augmentable rating of 4, which seems nice, but we have concerns about how to vary it and its size. If we change the orientation of the lego logos, then they could look the same from different perspectives.
 
 * QR codes are another option to use as markers, but they do not also provide enough features to detect them.
- ![] (https://drive.google.com/open?id=0B0E1whnQF33IQlg1NG02TVIzMEk) has features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-eV3liSWNRN1laRTA)
+ ![] (http://i.imgur.com/oJHrwQn.jpg?1) has features: ![] (http://i.imgur.com/4aYym5O.png?1)
 
- ![] (https://drive.google.com/open?id=0B0E1whnQF33IY2xkZm5yZVZsTjA) has features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-eUUw0MWpJc2JoaUE)
+ ![] (http://i.imgur.com/ZtBsouk.jpg?1) has features: ![] (http://i.imgur.com/PRSpYu3.png?1)
 
 * Also we have tried the pictures of legos:
- ![] (https://drive.google.com/open?id=0B0E1whnQF33IWU92cHVmbUlxMnM) has features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-ebzZKbEZoZ1dQWG8) 
- ![] (https://drive.google.com/open?id=0B8oTNR0cDXtDbWRKcWlJQndibkU) has features: ![] (https://drive.google.com/open?id=0B-UKl6-n2t-eTUI3eTZPWjBRbWc)
+ ![] (http://i.imgur.com/I6oPziW.jpg?1) has features: ![] (http://i.imgur.com/ptZJFPz.png?1) 
+ ![] (http://i.imgur.com/UFBEUB0.jpg?1) has features: ![] (http://i.imgur.com/oXXz98i.png?1)
 As it can be easily seen, there are not enough features from legos also.
 
 In conclusion we have discussed our experiments with Constantin and we have come to a decision that we should use either the frame markers supported by Vuforia or the image targets which are generated from `this` website, because lego pieces does not provide enough features for tracking.
@@ -49,6 +49,7 @@ for 6.4 x 6.4 ; 95cm.
 	We decide that 6.4 is too big and 3.3 is too small. 4 x 4 and 5 x 5 options were suitable and the most suitable one was 5 x 5. We will have our experiments with that.
 The plate is of size 6.4 x 4.8.
 	The marker can be seen below:
+![] (http://i.imgur.com/LGlA3bs.png?1)
 
 
 ##Try 3:
