@@ -14,10 +14,14 @@ Process.json:
 ```
 
 Possible variables at the json:
-* status: "waiting" | "printing" | "eror"
-* letter: "" | "<(string)letter>"
+
+```
+* status: "waiting" | "printing" | "error"
+* letter: "" | "<(string)uppercase letter>"
 * index: -1 | <(int)index number>
 * error: 0 | <(int)error code>
+
+```
 
 After receiving this we will visualize the printing stage like below. This image is just for giving an idea. The actual representation will look more realistic.
 
